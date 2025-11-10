@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión - Escuela Arcoíris 🌈</title>
+    <link rel="stylesheet" href="cesion.css">
+    <script src="cesion.js" defer></script>
+</head>
+
+<body>
+    <div class="login-container">
+        <h1>🏫 Escuela Arcoíris 🌈</h1>
+        <h2>Inicio de Sesión</h2>
+
+        <form id="form-login">
+            <div class="campo">
+                <label for="usuario">👤 Usuario</label>
+                <input type="text" id="usuario" placeholder="Ingrese su usuario" required>
+            </div>
+
+            <div class="campo">
+                <label for="clave">🔒 Contraseña</label>
+                <input type="password" id="clave" placeholder="Ingrese su contraseña" required>
+            </div>
+
+            <p id="mensaje-error"></p>
+
+            <button type="submit">Iniciar Sesión</button>
+        </form>
+    </div>
+</body>
+</html>
